@@ -1218,5 +1218,41 @@
   "PNC MATCHING GIFTS": {
     "id": "26-38471",
     "re_name": "PNC Foundation"
+  },
+  "Wings Credit Union": {
+    "id": "20-179955",
+    "re_name": "Ent Credit Union, now becoming Wings Credit Union Fund"
+  },
+  "Novartis": {
+    "id": "21-6841",
+    "re_name": "Novartis Foundation"
+  },
+  "Mass Mutual": {
+    "id": "24-10033",
+    "re_name": "MassMutual"
+  },
+  "PTC": {
+    "id": "26-40552",
+    "re_name": "PTC"
+  },
+  "Alaska Airlines": {
+    "id": "25-469",
+    "re_name": "Alaska Airlines"
+  },
+  "Dairy Farmers of America": {
+    "id": "26-48308",
+    "re_name": "Dairy Farmers of America"
+  },
+  "RxBenefits": {
+    "id": "25-974",
+    "re_name": "RxBenefits"
+  },
+  "Sony Electronics": {
+    "id": "26-48845",
+    "re_name": "Sony Electronics Inc."
+  },
+  "Starbucks": {
+    "id": "23-5504",
+    "re_name": "Starbucks Corporation"
   }
 }
