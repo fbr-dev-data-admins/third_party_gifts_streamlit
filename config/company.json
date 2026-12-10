@@ -1254,5 +1254,17 @@
   "Starbucks": {
     "id": "23-5504",
     "re_name": "Starbucks Corporation"
+  },
+  "SPARK": {
+    "id": "25-36705",
+    "re_name": "Spark"
+  },
+  "Amica": {
+    "id": "25-33457",
+    "re_name": "Amica"
+  },
+  "UMB": {
+    "id": "25-35100",
+    "re_name": "UMB"
   }
 }
